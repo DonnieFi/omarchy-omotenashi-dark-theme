@@ -39,7 +39,11 @@ The original vermilion `#c73e2b` is 3.52:1 on `#1c1710`, and `#d9533f` is 4.46:1
 
 ## Wallpaper
 
-`backgrounds/omotenashi-dark.png` is a dark-sumi companion made from the Omotenashi brand image (`assets/omotenashi.png` in the source repo). The tones are inverted through a warm ramp: the cream paper becomes warm sumi, the dark ink type becomes warm washi grey, and the vermilion marks and the red button with its label are kept. The lightest tones are capped at a warm grey so nothing glares on a dark desktop.
+Three 16:9 wallpapers (1280×720), cycled in this order:
+
+1. `backgrounds/01-omotenashi-sumi.jpg`: charcoal sumi paper with the Omotenashi `お` sigil and vermilion dot.
+2. `backgrounds/02-kyoto-rain-alley.jpg`: a rainy Kyoto alley at night, lit by red paper lanterns.
+3. `backgrounds/03-miyajima-twilight.jpg`: the great torii of Miyajima at twilight.
 
 ## License
 
