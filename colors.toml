@@ -1,0 +1,33 @@
+# Omotenashi Dark — warm sumi-ink counterpart to Omotenashi (light).
+# Surfaces are derived from the OM-SPEC-105 ink #2c2416; foreground is the washi paper #f5f0e8.
+mode = "dark"
+
+accent = "#d9604f"
+selection = "#3a3022"
+muted = "#8b7d6b"
+
+background = "#1c1710"
+dark_background = "#16120d"
+darker_background = "#14100b"
+lighter_background = "#2c2416"
+
+foreground = "#f5f0e8"
+dark_foreground = "#c4b8a5"
+light_foreground = "#e4dccd"
+bright_foreground = "#faf7f0"
+
+red = "#d9604f"
+yellow = "#d9a441"
+orange = "#d99a6c"
+green = "#8fb08a"
+cyan = "#7fa8a3"
+blue = "#86a3bf"
+magenta = "#b98aa3"
+brown = "#b08d6a"
+
+bright_red = "#ea8168"
+bright_yellow = "#e8b85c"
+bright_green = "#a6c4a0"
+bright_cyan = "#9cc2bc"
+bright_blue = "#a3bcd2"
+bright_magenta = "#cda3b8"
